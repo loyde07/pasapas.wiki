@@ -35,9 +35,9 @@ Le résultat attendu est une application mobile accessible et gratuite pour les 
 
 On a deux types de profil qu'il serait bien de distinguer : 
 
-* **Personne analphabète **: N'a jamais appris à lire ni à écrire et ne possède donc pas les compétences de base en lecture et en écriture.
+* **Personne analphabète**: N'a jamais appris à lire ni à écrire et ne possède donc pas les compétences de base en lecture et en écriture.
 
-* **Personne illettrée **: A été scolarisée et a appris à lire et à écrire, mais rencontre encore des difficultés importantes pour utiliser ces compétences dans la vie quotidienne.
+* **Personne illettrée**: A été scolarisée et a appris à lire et à écrire, mais rencontre encore des difficultés importantes pour utiliser ces compétences dans la vie quotidienne.
 
 (Liste des réunions avec le client)
 
