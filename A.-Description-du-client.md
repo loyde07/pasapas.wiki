@@ -23,9 +23,21 @@ Les applications de navigation existantes reposent surtout sur l’écrit et ne 
 
 ### Objectif du client 
 
+L’objectif du client (IOEP) est de mettre à disposition des personnes en situation d’analphabétisme ou d’illettrisme un outil adapté à leurs besoins. Dans ce cas, il s'agit de concevoir et développer une application mobile d’assistance aux déplacements, capable d’accompagner les utilisateurs depuis leur point de départ jusqu’à leur destination, à pied mais principalement en transports en commun, notamment sur les réseaux belges STIB, TEC, SNCB et De Lijn.
+
+L’application doit permettre aux utilisateurs de choisir une destination, de comprendre l’itinéraire à suivre et d’être guidés tout au long de leur trajet grâce à des indications principalement vocales et visuelles. Cet accompagnement doit tenir compte des différents niveaux d’autonomie des utilisateurs et les aider à faire face aux éventuelles difficultés ou imprévus rencontrés pendant leurs déplacements.
+
 ### Finalité du projet 
+
+Le résultat attendu est une application mobile accessible et gratuite pour les utilisateurs, qui leur permette de réaliser leurs trajets avec davantage d’indépendance et de confiance, sans forcément dépendre d’un proche. 
 
 ## Description du public cible / Utilisateur 
 
-### (Liste des réunions avec le client)
+On a deux types de profil qu'il serait bien de distinguer : 
+
+* **Personne analphabète **: N'a jamais appris à lire ni à écrire et ne possède donc pas les compétences de base en lecture et en écriture.
+
+* **Personne illettrée **: A été scolarisée et a appris à lire et à écrire, mais rencontre encore des difficultés importantes pour utiliser ces compétences dans la vie quotidienne.
+
+(Liste des réunions avec le client)
 
