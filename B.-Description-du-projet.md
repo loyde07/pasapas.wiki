@@ -1,6 +1,5 @@
 ## Description du projet
 
-
 ### Description textuelle complète du projet 
 
 Le projet consiste à concevoir une application d'assistance pour des personnes en situation d'analphabétisme et d'illettrisme à se déplacer notamment les transports en commun.
@@ -15,3 +14,9 @@ L’application proposera un accompagnement adapté aux transports en commun bel
 ### Maquette ou schémas 
 
 ### Liste des contraintes 
+
+-  Localisation : L'application dépend de la position de l'utilisateur pour le guider.
+-  Les données des transports belges : L'application dépend de données fournies par la STIB, le TEC, la SNCB et De Lijn, du coup, les retards, les déviations et les suppressions et les perturbations  doivent être connus assez tôt.
+-  L'application doit être accessibles sans lecture : Les principales actions doivent pouvoir être réalisées sans maîtriser la lecture et l'écriture.
+-  Compatibilité mobile	L'application doit idéalement fonctionner sur Android et iOS, dont les autorisations et comportements peuvent différer.
+-  La diversité des utilisateurs: Les utilisateurs n'ont pas tous les mêmes capacités de lecture, d'orientation ou de maîtrise du smartphone donc l'application doit pouvoir être compréhensible par ses différents types d'utilisateurs.  
